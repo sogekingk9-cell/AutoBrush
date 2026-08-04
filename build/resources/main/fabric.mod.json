@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "autobrush",
+  "version": "${version}",
+  "name": "AutoBrush",
+  "description": "Automatic suspicious sand brush bot",
+  "authors": [
+    "sogekingk9-cell"
+  ],
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "me.bekzat.autobrush.AutoBrushClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.15.11",
+    "minecraft": "~1.20.6",
+    "fabric-api": "*"
+  }
+}
